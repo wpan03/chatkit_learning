@@ -1,0 +1,43 @@
+:root {
+  color: #10202e;
+  font-family: "IBM Plex Sans", "Segoe UI", sans-serif;
+  background: linear-gradient(160deg, #eff7ff 0%, #fcf9f2 100%);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.app-shell {
+  margin: 0 auto;
+  max-width: 1024px;
+  min-height: 100vh;
+  padding: 24px 16px 32px;
+}
+
+.hero h1 {
+  font-size: clamp(1.6rem, 2.2vw, 2.4rem);
+  margin: 0;
+}
+
+.hero p {
+  margin: 8px 0 18px;
+  color: #4e6071;
+}
+
+.chat-shell {
+  height: min(78vh, 760px);
+  border: 1px solid #dce6ef;
+  border-radius: 14px;
+  background: #ffffffd6;
+  box-shadow: 0 16px 40px #1f34450f;
+  overflow: hidden;
+}
+
+.chat-widget {
+  height: 100%;
+}

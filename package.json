@@ -1,0 +1,12 @@
+{
+  "name": "chatkit-data-query-agent",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "dev": "concurrently -n backend,frontend -c cyan,magenta \"uv run uvicorn backend.app.main:app --reload --host 127.0.0.1 --port 8000\" \"npm --prefix frontend run dev\"",
+    "test:backend": "uv run pytest backend/tests"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

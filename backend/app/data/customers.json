@@ -1,0 +1,98 @@
+[
+  {
+    "id": "C001",
+    "name": "Nimbus Health Systems",
+    "segment": "Enterprise",
+    "arr_usd": 480000,
+    "industry": "Healthcare",
+    "last_active_date": "2026-02-20"
+  },
+  {
+    "id": "C002",
+    "name": "Aurora Retail Group",
+    "segment": "SMB",
+    "arr_usd": 52000,
+    "industry": "Retail",
+    "last_active_date": "2026-01-31"
+  },
+  {
+    "id": "C003",
+    "name": "Riverbank Financial",
+    "segment": "Mid-Market",
+    "arr_usd": 205000,
+    "industry": "Finance",
+    "last_active_date": "2026-02-14"
+  },
+  {
+    "id": "C004",
+    "name": "BluePeak Logistics",
+    "segment": "Mid-Market",
+    "arr_usd": 162000,
+    "industry": "Logistics",
+    "last_active_date": "2025-12-12"
+  },
+  {
+    "id": "C005",
+    "name": "Northstar Manufacturing",
+    "segment": "Enterprise",
+    "arr_usd": 610000,
+    "industry": "Manufacturing",
+    "last_active_date": "2026-02-02"
+  },
+  {
+    "id": "C006",
+    "name": "Maple Grove Clinics",
+    "segment": "SMB",
+    "arr_usd": 47000,
+    "industry": "Healthcare",
+    "last_active_date": "2026-02-11"
+  },
+  {
+    "id": "C007",
+    "name": "Pioneer Commerce",
+    "segment": "Enterprise",
+    "arr_usd": 720000,
+    "industry": "Retail",
+    "last_active_date": "2026-01-19"
+  },
+  {
+    "id": "C008",
+    "name": "Summit Biotech",
+    "segment": "Enterprise",
+    "arr_usd": 550000,
+    "industry": "Healthcare",
+    "last_active_date": "2026-02-23"
+  },
+  {
+    "id": "C009",
+    "name": "Harbor Energy",
+    "segment": "Mid-Market",
+    "arr_usd": 185000,
+    "industry": "Energy",
+    "last_active_date": "2026-02-07"
+  },
+  {
+    "id": "C010",
+    "name": "Clover Education Network",
+    "segment": "SMB",
+    "arr_usd": 39000,
+    "industry": "Education",
+    "last_active_date": "2025-11-05"
+  },
+  {
+    "id": "C011",
+    "name": "Atlas Insurance",
+    "segment": "Enterprise",
+    "arr_usd": 690000,
+    "industry": "Finance",
+    "last_active_date": "2026-02-16"
+  },
+  {
+    "id": "C012",
+    "name": "Lumen Hospitality",
+    "segment": "SMB",
+    "arr_usd": 58000,
+    "industry": "Hospitality",
+    "last_active_date": "2026-02-04"
+  }
+]
